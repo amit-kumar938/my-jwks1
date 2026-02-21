@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "alg": "RS384",
+      "use": "sig",
+      "kid": "a9db5f15-58ec-4d38-8282-08b300e63465",
+      "n": "6jXU3DTr4Fm2DIlOzWLjxcJBsRslQA20C-u2GPHYWyaZ-k8FZEqx47FvN-o5Ps6g5Kn6l1SEUvZN8lkdP-B-4INGrWomCun3h8HXJU8WaM7bUhRErgTKxcpFhOIcciyLDUAYd9jPbMhKqrfn3_ATCW_Z2FAWmbPVfVA7VwlkxzXyURTkSWr3O1rx998pdMvSBXrof1G7BPMkOvKOJoLywOkRgs3e--YrNTE84HIJOr7xImMuhWMLG0_0VIePVcD2yfrJn-yEwfCD3DLshW9plgc-TAhbOecCTKVtR9ki2D-myf28Xg6yzLLWPkgUVV7DCXBNxczNLBFI2FinWvDj_Q",
+      "e": "AQAB"
+    }
+  ]
+}
